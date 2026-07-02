@@ -102,4 +102,4 @@ streamlit_app.py  — Dashboard
 
 ---
 
-*GEN AI Capstone-2 — Sigmoid Data Engineering Program*
+*GEN AI Capstone-2 — Data Engineering Program*
